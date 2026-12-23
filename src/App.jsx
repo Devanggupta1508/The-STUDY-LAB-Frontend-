@@ -9,6 +9,7 @@ import Login from "./auth/Login.jsx";
 import Sign from "./auth/Sign.jsx";
 import Internship from './landing_page/home/Internship'; 
 import ViewTask from './landing_page/home/ViewTask';
+import SemNotes from './landing_page/semNotes/SemNotesPage';
 
 import { useState } from "react";
 function App() {
@@ -28,7 +29,7 @@ function App() {
 
             <Route path="/pyqs" element={<PYQPage/>}></Route>
 
-
+                 <Route path ="/SemNotes" element={<SemNotes/>}>  </Route>
    
 
 
